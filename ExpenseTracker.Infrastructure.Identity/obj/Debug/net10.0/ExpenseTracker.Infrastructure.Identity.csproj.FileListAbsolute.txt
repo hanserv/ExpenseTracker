@@ -1,0 +1,17 @@
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.deps.json
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.pdb
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.AssemblyInfoInputs.cache
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.AssemblyInfo.cs
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.csproj.CoreCompileInputs.cache
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\refint\ExpenseTracker.Infrastructure.Identity.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.pdb
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ref\ExpenseTracker.Infrastructure.Identity.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Core.Application.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Core.Domain.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Core.Application.pdb
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\bin\Debug\net10.0\ExpenseTracker.Core.Domain.pdb
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseTracker.Infrastructure.Identity.csproj.AssemblyReference.cache
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Infrastructure.Identity\obj\Debug\net10.0\ExpenseT.ACEBB3E4.Up2Date

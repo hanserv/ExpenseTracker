@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Source/" />
+  <Folder Name="/Source/Core/">
+    <Project Path="ExpenseTracker.Core.Application/ExpenseTracker.Core.Application.csproj" />
+    <Project Path="ExpenseTracker.Core.Domain/ExpenseTracker.Core.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Source/Infrastructure/">
+    <Project Path="ExpenseTracker.Infrastructure.Identity/ExpenseTracker.Infrastructure.Identity.csproj" />
+    <Project Path="ExpenseTracker.Infrastructure.Persistence/ExpenseTracker.Infrastructure.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Source/Presentation/">
+    <Project Path="ExpenseTracker.WebApp/ExpenseTracker.WebApp.csproj" />
+  </Folder>
+</Solution>

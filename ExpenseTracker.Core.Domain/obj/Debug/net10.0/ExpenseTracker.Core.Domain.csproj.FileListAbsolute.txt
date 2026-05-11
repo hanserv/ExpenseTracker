@@ -1,0 +1,11 @@
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\bin\Debug\net10.0\ExpenseTracker.Core.Domain.deps.json
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\bin\Debug\net10.0\ExpenseTracker.Core.Domain.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\bin\Debug\net10.0\ExpenseTracker.Core.Domain.pdb
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ExpenseTracker.Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ExpenseTracker.Core.Domain.AssemblyInfoInputs.cache
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ExpenseTracker.Core.Domain.AssemblyInfo.cs
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ExpenseTracker.Core.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ExpenseTracker.Core.Domain.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\refint\ExpenseTracker.Core.Domain.dll
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ExpenseTracker.Core.Domain.pdb
+C:\Users\hanse\source\repos\MVC\ExpenseTracker\ExpenseTracker.Core.Domain\obj\Debug\net10.0\ref\ExpenseTracker.Core.Domain.dll
